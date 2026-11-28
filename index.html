@@ -32,10 +32,18 @@
   body{
     font-family:"Courier Prime","Courier New",monospace;
     color:var(--ink);
-    background:var(--paper) url("assets/paper.jpg") center top / 900px auto repeat;
+    background:var(--paper);
     line-height:1.55;
     font-size:17px;
     -webkit-font-smoothing:antialiased;
+  }
+  /* una sola hoja de papel fija detrás del contenido: sin costuras */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:var(--paper) url("assets/paper_h.jpg") center / cover no-repeat;
+  }
+  @media (orientation:portrait){
+    body::before{background-image:url("assets/paper_v.jpg")}
   }
   a{color:inherit}
   img{display:block;max-width:100%;height:auto}

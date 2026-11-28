@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angelux · Eurotrip 2026</title>
+<meta name="description" content="Angelux, house music desde CDMX, de gira por Europa en diciembre 2026: Madrid, Ámsterdam, Londres y Tromsø.">
+<meta property="og:title" content="Angelux · Eurotrip 2026">
+<meta property="og:description" content="Madrid 04.12 · Amsterdam 05.12 · London 12.12 · Tromsø 13.12">
+<meta property="og:image" content="https://angeluxmusic.com/assets/og.jpg">
+<meta property="og:url" content="https://angeluxmusic.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#efede8">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1f1d19;
+    --ink-soft:#4a463d;
+    --gold:#7d744f;
+    --gold-deep:#625a3b;
+    --tape:#e6dcc4;
+    --line:rgba(31,29,25,.16);
+    --paper:#efede8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{overflow-x:hidden}
+  body{
+    font-family:"Courier Prime","Courier New",monospace;
+    color:var(--ink);
+    background:var(--paper) url("assets/paper.jpg") center top / 900px auto repeat;
+    line-height:1.55;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+  /* idioma */
+  html[lang="es"] .en, html[lang="en"] .es{display:none!important}
+  .lang{position:fixed;top:14px;right:14px;z-index:10;display:flex;gap:2px;
+    background:var(--tape);padding:4px;border-radius:2px;box-shadow:0 1px 3px rgba(0,0,0,.12);transform:rotate(1.5deg)}
+  .lang button{font:inherit;font-size:14px;font-weight:700;border:0;background:none;padding:4px 9px;cursor:pointer;color:var(--ink-soft)}
+  html[lang="es"] .lang [data-l="es"], html[lang="en"] .lang [data-l="en"]{background:var(--ink);color:var(--paper)}
+
+  /* portada */
+  header.wrap{padding-top:76px;padding-bottom:28px;text-align:center}
+  header .logo{width:min(560px,86%);margin:0 auto}
+  header h1{font-weight:400;font-size:clamp(28px,6vw,42px);letter-spacing:.06em;margin-top:18px}
+  header .sub{color:var(--ink-soft);margin-top:6px;font-size:16px}
+
+  /* foto con cinta */
+  .photo{position:relative;margin:34px auto 8px;width:min(560px,100%);background:#fff;padding:10px 10px 12px;
+    box-shadow:0 2px 10px rgba(0,0,0,.14);transform:rotate(-1.2deg)}
+  .photo::before,.photo::after{content:"";position:absolute;top:-14px;width:110px;height:30px;background:var(--tape);opacity:.92;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+  .photo::before{left:-18px;transform:rotate(-14deg)}
+  .photo::after{right:-18px;transform:rotate(12deg)}
+
+  section{padding:44px 0}
+  h2{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);font-weight:700;margin-bottom:22px;display:flex;align-items:center;gap:14px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* fechas */
+  .dates{list-style:none}
+  .date{display:grid;grid-template-columns:118px 1fr;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+  .date:first-child{border-top:1px solid var(--line)}
+  .date .flag{width:118px;transform:rotate(-2deg)}
+  .date:nth-child(even) .flag{transform:rotate(2deg)}
+  .date .when{font-size:22px;color:var(--gold);letter-spacing:.04em}
+  .date .city{font-size:26px;font-weight:700;letter-spacing:.06em;margin-left:12px;color:var(--ink)}
+  .date .venue{font-size:18px;margin-top:2px}
+  .date .meta{font-size:15px;color:var(--ink-soft);margin-top:4px}
+  .date .actions{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{display:inline-block;background:var(--ink);color:var(--paper);font-size:13px;font-weight:700;padding:2px 8px;letter-spacing:.04em;margin-left:6px;vertical-align:2px}
+  .btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:14px;font-weight:700;text-decoration:none;
+    border:1.5px solid var(--ink);padding:6px 12px;background:rgba(255,255,255,.55);transition:background .15s,color .15s}
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn.solid{background:var(--ink);color:var(--paper)}
+  .btn.solid:hover{background:var(--gold-deep);border-color:var(--gold-deep)}
+  .note{font-size:14px;color:var(--ink-soft);margin-top:14px}
+
+  /* destacada madrid */
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+  .feature .flyer{background:#fff;padding:8px;box-shadow:0 2px 10px rgba(0,0,0,.14);transform:rotate(1.4deg)}
+  .feature h3{font-size:30px;line-height:1.15;letter-spacing:.03em}
+  .feature p{margin-top:12px}
+  .feature .free{display:inline-block;margin-top:14px;background:var(--tape);padding:6px 12px;font-weight:700;transform:rotate(-1.5deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+
+  /* bio */
+  .bio p+p{margin-top:12px}
+  .stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:22px}
+  .stats div{font-size:14px;color:var(--ink-soft)}
+  .stats b{display:block;font-size:30px;color:var(--gold);font-weight:700;letter-spacing:.02em}
+
+  /* escuchar */
+  .links{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .card{display:block;text-decoration:none;background:rgba(255,255,255,.6);border:1.5px solid var(--ink);padding:14px 16px;transition:transform .15s,background .15s}
+  .card:hover{transform:translateY(-2px);background:#fff}
+  .card small{display:block;color:var(--gold-deep);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+  .card > span{display:block;font-size:18px;font-weight:700;margin-top:2px}
+  .card em{display:block;font-style:normal;font-size:14px;color:var(--ink-soft);margin-top:2px}
+
+  /* booking */
+  .booking{text-align:center;background:rgba(255,255,255,.55);border:1.5px solid var(--ink);padding:30px 20px;position:relative}
+  .booking::before{content:"";position:absolute;top:-13px;left:50%;width:120px;height:26px;margin-left:-60px;background:var(--tape);transform:rotate(-2deg)}
+  .booking .mail{display:inline-block;font-size:clamp(17px,4.2vw,22px);font-weight:700;margin:10px 0 18px;word-break:break-all}
+  .booking .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+
+  footer.wrap{text-align:center;padding-top:40px;padding-bottom:60px;font-size:14px;color:var(--ink-soft)}
+  footer a{font-weight:700}
+
+  @media (max-width:640px){
+    body{font-size:16px}
+    header.wrap{padding-top:68px}
+    .date{grid-template-columns:78px 1fr;gap:14px;align-items:start}
+    .date .flag{width:78px;margin-top:4px}
+    .date .when{font-size:18px}
+    .date .city{font-size:21px;margin-left:8px}
+    .date .venue{font-size:16px}
+    .feature{grid-template-columns:1fr}
+    .feature .flyer{max-width:340px;margin:0 auto}
+    .feature h3{font-size:25px}
+    .links{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="lang" role="group" aria-label="Idioma / Language">
+  <button type="button" data-l="es">ES</button>
+  <button type="button" data-l="en">EN</button>
+</div>
+
+<header class="wrap">
+  <img class="logo" src="assets/logo.png" alt="ANGELUX" width="1400" height="284">
+  <h1>Eurotrip 2026</h1>
+  <p class="sub">
+    <span class="es">House music desde la Ciudad de México · diciembre 2026</span>
+    <span class="en">House music from Mexico City · December 2026</span>
+  </p>
+  <figure class="photo">
+    <img src="assets/duo.jpg" alt="Angelux" width="1800" height="1800" loading="eager">
+  </figure>
+</header>
+
+<main class="wrap">
+
+  <section id="fechas" aria-labelledby="h-fechas">
+    <h2 id="h-fechas"><span class="es">Fechas</span><span class="en">Dates</span></h2>
+    <ol class="dates">
+      <li class="date">
+        <img class="flag" src="assets/flag_es.png" alt="España" width="420" height="331">
+        <div>
+          <div><span class="when">04.12</span><span class="city">MADRID</span></div>
+          <div class="venue">Café La Palma <span class="tag"><span class="es">ENTRADA LIBRE HASTA 1:00</span><span class="en">FREE ENTRY UNTIL 1AM</span></span></div>
+          <div class="meta">
+            <span class="es">Viernes 4 dic · set 00:00–03:00 · con Vikenzo</span>
+            <span class="en">Friday 4 Dec · set 00:00–03:00 · with Vikenzo</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20La%20Palma%2C%20Calle%20de%20la%20Palma%2C%20Madrid" target="_blank" rel="noopener"><span class="es">Cómo llegar</span><span class="en">Directions</span> ↗</a>
+            <a class="btn" href="#madrid"><span class="es">Ver flyer</span><span class="en">See flyer</span></a>
+          </div>
+        </div>
+      </li>
+      <li class="date">
+        <img class="flag" src="assets/flag_nl.png" alt="Nederland" width="420" height="333">
+        <div>
+          <div><span class="when">05.12</span><span class="city">AMSTERDAM</span></div>
+          <div class="venue">Bordello Aperitivo</div>
+          <div class="meta">
+            <span class="es">Sábado 5 dic · 20:00–22:30</span>
+            <span class="en">Saturday 5 Dec · 20:00–22:30</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bordello%20Aperitivo%20Amsterdam" target="_blank" rel="noopener"><span class="es">Cómo llegar</span><span class="en">Directions</span> ↗</a>
+          </div>
+        </div>
+      </li>
+      <li class="date">
+        <img class="flag" src="assets/flag_uk.png" alt="United Kingdom" width="420" height="271">
+        <div>
+          <div><span class="when">12.12</span><span class="city">LONDON</span></div>
+          <div class="venue">Mezcalito Brompton</div>
+          <div class="meta">
+            <span class="es">Sábado 12 dic · 00:00–02:00 · 158 Old Brompton Rd</span>
+            <span class="en">Saturday 12 Dec · 00:00–02:00 · 158 Old Brompton Rd</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mezcalito%2C%20158%20Old%20Brompton%20Rd%2C%20London%20SW5%200BA" target="_blank" rel="noopener"><span class="es">Cómo llegar</span><span class="en">Directions</span> ↗</a>
+          </div>
+        </div>
+      </li>
+      <li class="date">
+        <img class="flag" src="assets/flag_no.png" alt="Norge" width="420" height="366">
+        <div>
+          <div><span class="when">13.12</span><span class="city">TROMSØ</span></div>
+          <div class="venue">DJ Hub Night @ Bastard Bar</div>
+          <div class="meta">
+            <span class="es">Domingo 13 dic · 22:00–23:00</span>
+            <span class="en">Sunday 13 Dec · 22:00–23:00</span>
+          </div>
+          <div class="actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bastard%20Bar%20Troms%C3%B8" target="_blank" rel="noopener"><span class="es">Cómo llegar</span><span class="en">Directions</span> ↗</a>
+          </div>
+        </div>
+      </li>
+    </ol>
+    <p class="note">
+      <span class="es">Horarios en hora local de cada ciudad.</span>
+      <span class="en">All times are local.</span>
+    </p>
+  </section>
+
+  <section id="madrid" aria-labelledby="h-madrid">
+    <h2 id="h-madrid"><span class="es">Próxima fecha</span><span class="en">Next show</span></h2>
+    <div class="feature">
+      <img class="flyer" src="assets/flyer_madrid.jpg" alt="Flyer: Café La Palma presenta Vikenzo y Angelux, viernes 4 de diciembre de 2026" width="990" height="1400" loading="lazy">
+      <div>
+        <h3>Madrid<br>Café La Palma</h3>
+        <p class="es">Viernes 4 de diciembre. Café La Palma presenta a Vikenzo (Es Moli Club, Mallorca) y Angelux (CDMX) con un set de 3 horas: un viaje de ritmos y sazones house.</p>
+        <p class="en">Friday 4 December. Café La Palma presents Vikenzo (Es Moli Club, Mallorca) and Angelux (Mexico City) with a 3-hour set: a journey through house rhythms and Mexican flavour.</p>
+        <span class="free"><span class="es">Entrada libre hasta la 1:00</span><span class="en">Free entry until 1am</span></span>
+        <div class="actions" style="margin-top:18px;display:flex;flex-wrap:wrap;gap:8px">
+          <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Caf%C3%A9%20La%20Palma%2C%20Calle%20de%20la%20Palma%2C%20Madrid" target="_blank" rel="noopener"><span class="es">Cómo llegar</span><span class="en">Directions</span> ↗</a>
+          <a class="btn" href="https://cafelapalma.com" target="_blank" rel="noopener">cafelapalma.com ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bio" aria-labelledby="h-bio" class="bio">
+    <h2 id="h-bio"><span class="es">Angelux</span><span class="en">Angelux</span></h2>
+    <p class="es">Angelux es un proyecto house de la Ciudad de México que mezcla latin, afro y tech house con raíces mexicanas. Sus miembros han lanzado música en sellos como Eclipse Records MX, EMPO Mas Label, La Clinica Recs, Flex Up Crew y Worldwide Records.</p>
+    <p class="en">Angelux is a house project from Mexico City blending latin, afro and tech house with Mexican roots. Its members have released on labels such as Eclipse Records MX, EMPO Mas Label, La Clinica Recs, Flex Up Crew and Worldwide Records.</p>
+    <p class="es">Destacan “Ya Es Miércoles”, que tiene a Madrid entre sus 10 ciudades con más escuchas, y “Under the Stars”.</p>
+    <p class="en">Highlights include “Ya Es Miércoles”, with Madrid among its top 10 listening cities, and “Under the Stars”.</p>
+    <div class="stats">
+      <div><b>570K+</b><span class="es">streams en plataformas</span><span class="en">streams across platforms</span></div>
+      <div><b>4</b><span class="es">ciudades en diciembre</span><span class="en">cities in December</span></div>
+      <div><b>CDMX</b><span class="es">Ciudad de México</span><span class="en">Mexico City</span></div>
+    </div>
+  </section>
+
+  <section id="escuchar" aria-labelledby="h-escuchar">
+    <h2 id="h-escuchar"><span class="es">Escucha</span><span class="en">Listen</span></h2>
+    <div class="links">
+      <a class="card" href="https://open.spotify.com/artist/0I8iQbnoGhUtrMmYrucbyT" target="_blank" rel="noopener">
+        <small>Spotify</small><span>Angelux</span>
+        <em><span class="es">Todos los lanzamientos</span><span class="en">All releases</span></em>
+      </a>
+      <a class="card" href="https://soundcloud.com/itsangelux/angelux-house-mix-2026/s-khzLiB5CPW0" target="_blank" rel="noopener">
+        <small>SoundCloud</small><span>House Mix 2026</span>
+        <em><span class="es">El sonido del tour</span><span class="en">The sound of the tour</span></em>
+      </a>
+      <a class="card" href="https://soundcloud.com/itsangelux/angelux-afro-house-september/s-Vmp03YPntsH" target="_blank" rel="noopener">
+        <small>SoundCloud</small><span>Afro House Mix</span>
+        <em><span class="es">Lado afro</span><span class="en">The afro side</span></em>
+      </a>
+      <a class="card" href="https://www.instagram.com/angelux_music/" target="_blank" rel="noopener">
+        <small>Instagram</small><span>@angelux_music</span>
+        <em><span class="es">Síguenos en la gira</span><span class="en">Follow the tour</span></em>
+      </a>
+    </div>
+  </section>
+
+  <section id="booking" aria-labelledby="h-booking">
+    <h2 id="h-booking">Booking</h2>
+    <div class="booking">
+      <p class="es">¿Quieres a Angelux en tu club, bar o evento?</p>
+      <p class="en">Want Angelux at your club, bar or event?</p>
+      <a class="mail" href="mailto:its.angelux.music@gmail.com">its.angelux.music@gmail.com</a>
+      <div class="row">
+        <a class="btn solid" href="mailto:its.angelux.music@gmail.com?subject=Booking%20Angelux"><span class="es">Escribir</span><span class="en">Email us</span></a>
+        <a class="btn" href="assets/angelux_presskit_2026_esp.pdf" target="_blank" rel="noopener">Presskit ESP ↓</a>
+        <a class="btn" href="assets/angelux_presskit_2026_eng.pdf" target="_blank" rel="noopener">Presskit ENG ↓</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Angelux · <a href="https://www.instagram.com/angelux_music/" target="_blank" rel="noopener">@angelux_music</a></p>
+</footer>
+
+<script>
+  (function(){
+    var root = document.documentElement;
+    function set(l){ root.lang = l; try{ localStorage.setItem('lang', l); }catch(e){} }
+    var saved = null;
+    try{ saved = localStorage.getItem('lang'); }catch(e){}
+    var nav = (navigator.language || 'es').slice(0,2).toLowerCase();
+    set(saved || (nav === 'es' ? 'es' : 'en'));
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.addEventListener('click', function(){ set(b.getAttribute('data-l')); });
+    });
+  })();
+</script>
+</body>
+</html>
